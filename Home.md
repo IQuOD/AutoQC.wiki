@@ -1,0 +1,1 @@
+Welcome to the AutoQC wiki! We'll be using this wiki for instructions and how-to's on some of the more detailed parts of AutoQC use and development. For basic setup and running, please see the README.
